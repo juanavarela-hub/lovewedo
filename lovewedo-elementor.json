@@ -1,0 +1,439 @@
+{
+  "version": "0.4",
+  "title": "Love We Do — Home",
+  "type": "page",
+  "content": [
+    {
+      "id": "175dd949",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "height": "min-height",
+        "min_height": {
+          "unit": "px",
+          "size": 0
+        }
+      },
+      "elements": [
+        {
+          "id": "3726819f",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "d09fa90a",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "<style>\n@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Archivo+Black&family=JetBrains+Mono:wght@400;500&display=swap');\n:root{--lwd-pink:#E8358C;--lwd-yellow:#FFE600;--lwd-ink:#0A0A0A;--lwd-green:#4BE551;--lwd-cyan:#2EE6F0;--lwd-magenta:#FF2BD6;}\n.elementor-page{background:#FFE600!important;}\n*{box-sizing:border-box;}\na{color:inherit;text-decoration:none;}\n@keyframes lwd-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}\n@keyframes lwd-pulse{0%{box-shadow:0 0 0 0 rgba(232,53,140,.7)}100%{box-shadow:0 0 0 14px rgba(232,53,140,0)}}\n@keyframes lwd-beat{0%,100%{transform:translateY(0.06em) scale(1)}20%{transform:translateY(0.06em) scale(1.15)}40%{transform:translateY(0.06em) scale(0.95)}}\n</style>"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "703a01a9",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#E8358C"
+      },
+      "elements": [
+        {
+          "id": "f2308531",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "3c46a993",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "\n<style>\n.lwd-topbar{background:#E8358C;color:#fff;border-bottom:2px solid #0A0A0A;position:sticky;top:0;z-index:9999;}\n.lwd-topbar-inner{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:32px;padding:14px 28px;max-width:100%;}\n.lwd-brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:#fff;}\n.lwd-brand-mark{width:56px;height:56px;background:#fff;border-radius:12px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;place-items:center;color:#E8358C;font-family:\"Archivo Black\",sans-serif;font-size:18px;line-height:1;padding:6px;box-shadow:0 0 0 2px #0A0A0A;}\n.lwd-brand-mark>span{display:grid;place-items:center;width:100%;height:100%;font-size:18px;font-weight:900;}\n.lwd-diamond{width:22px;height:22px;background:#E8358C;transform:rotate(45deg);display:grid;place-items:center;border-radius:3px;}\n.lwd-brand-name{font-family:\"Archivo Black\",sans-serif;letter-spacing:0.02em;line-height:1;}\n.lwd-brand-name .r1{font-size:12px;letter-spacing:.18em;opacity:.9;font-family:\"JetBrains Mono\",monospace;}\n.lwd-brand-name .r2{font-size:22px;margin-top:4px;}\n.lwd-nav{justify-self:center;display:flex;align-items:center;gap:4px;background:rgba(0,0,0,.18);padding:6px;border-radius:999px;border:1.5px solid rgba(255,255,255,.25);}\n.lwd-nav a{padding:10px 18px;border-radius:999px;font-weight:600;font-size:14px;color:#fff;font-family:\"Archivo\",sans-serif;}\n.lwd-nav a:hover{background:rgba(255,255,255,.18);}\n.lwd-nav a.active{background:#fff;color:#E8358C;}\n.lwd-cta{display:inline-flex;align-items:center;gap:12px;padding:14px 22px 14px 26px;background:#0A0A0A;color:#FFE600;border-radius:999px;font-weight:800;font-size:14px;font-family:\"Archivo\",sans-serif;border:2px solid #0A0A0A;}\n.lwd-cta:hover{background:#FFE600;color:#0A0A0A;}\n.lwd-cta-arrow{width:28px;height:28px;background:#FFE600;color:#0A0A0A;border-radius:50%;display:grid;place-items:center;}\n</style>\n<header class=\"lwd-topbar\">\n  <div class=\"lwd-topbar-inner\">\n    <a href=\"#\" class=\"lwd-brand\">\n      <span class=\"lwd-brand-mark\">\n        <span>L</span><span><span class=\"lwd-diamond\" style=\"display:grid;place-items:center;\"><svg width=\"12\" height=\"11\" viewBox=\"0 0 24 22\" fill=\"none\"><path d=\"M12 21S2 14.5 2 7.8C2 4.6 4.5 2 7.7 2c1.9 0 3.5 1 4.3 2.4C12.8 3 14.4 2 16.3 2 19.5 2 22 4.6 22 7.8 22 14.5 12 21 12 21Z\" fill=\"#fff\" transform=\"rotate(-45,12,11)\"/></svg></span></span>\n        <span>W</span><span>D</span>\n      </span>\n      <span class=\"lwd-brand-name\">\n        <span class=\"r1\">EST. 2018 · VLC</span>\n        <span class=\"r2\">LOVE WE DO</span>\n      </span>\n    </a>\n    <nav class=\"lwd-nav\">\n      <a href=\"#manifiesto\" class=\"active\">Manifiesto</a>\n      <a href=\"#servicios\">Servicios</a>\n      <a href=\"#portafolio\">Portafolio</a>\n    </nav>\n    <a href=\"#contacto\" class=\"lwd-cta\">\n      Hablemos de tu proyecto\n      <span class=\"lwd-cta-arrow\">\n        <svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M5 19L19 5M19 5H8M19 5V16\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>\n      </span>\n    </a>\n  </div>\n</header>\n"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9f1e38c7",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#0A0A0A",
+        "custom_css": "border-bottom:2px solid #0A0A0A;"
+      },
+      "elements": [
+        {
+          "id": "eb93ac03",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "0050a11a",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "\n<style>\n.lwd-marquee{background:#0A0A0A;color:#FFE600;border-bottom:2px solid #0A0A0A;overflow:hidden;font-family:\"Archivo Black\",sans-serif;font-size:14px;letter-spacing:.06em;text-transform:uppercase;}\n.lwd-marquee-track{display:inline-flex;gap:36px;padding:10px 0;white-space:nowrap;animation:lwd-scroll 38s linear infinite;}\n.lwd-marquee .item{display:inline-flex;align-items:center;gap:36px;}\n.lwd-marquee .sep{color:#E8358C;}\n</style>\n<div class=\"lwd-marquee\">\n  <div class=\"lwd-marquee-track\">\n    <span class=\"item\"><span>Concepto</span><span class=\"sep\">✦</span><span>Estrategia</span><span class=\"sep\">✦</span><span>Narrativa Cultural</span><span class=\"sep\">✦</span><span>Brand Experience</span><span class=\"sep\">✦</span><span>Employer Branding</span><span class=\"sep\">✦</span><span>Activaciones</span><span class=\"sep\">✦</span></span>\n    <span class=\"item\"><span>Concepto</span><span class=\"sep\">✦</span><span>Estrategia</span><span class=\"sep\">✦</span><span>Narrativa Cultural</span><span class=\"sep\">✦</span><span>Brand Experience</span><span class=\"sep\">✦</span><span>Employer Branding</span><span class=\"sep\">✦</span><span>Activaciones</span><span class=\"sep\">✦</span></span>\n  </div>\n</div>\n"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f23a005",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFE600"
+      },
+      "elements": [
+        {
+          "id": "866376bb",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "f3c63fcc",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "\n<style>\n.lwd-hero{padding:120px 64px 140px;border-bottom:2px solid #0A0A0A;position:relative;background:#FFE600;}\n.lwd-hero .kicker{display:inline-flex;align-items:center;gap:14px;font-family:\"JetBrains Mono\",monospace;font-size:13px;letter-spacing:.04em;background:#0A0A0A;color:#FFE600;padding:10px 18px;border-radius:999px;margin-bottom:56px;}\n.lwd-hero .pulse{width:8px;height:8px;border-radius:50%;background:#E8358C;animation:lwd-pulse 1.6s ease-out infinite;}\n.lwd-hero h1{font-family:\"Archivo\",sans-serif;font-weight:900;letter-spacing:-0.025em;line-height:0.95;font-size:clamp(56px,7.2vw,132px);max-width:1500px;color:#0A0A0A;}\n.lwd-hero h1 em{font-style:normal;color:#E8358C;}\n.lwd-hero h1 .pink-underline{position:relative;display:inline-block;}\n.lwd-hero h1 .pink-underline::after{content:\"\";position:absolute;left:-2%;right:-2%;bottom:6%;height:14%;background:#E8358C;z-index:-1;transform:skew(-6deg,-1deg);}\n</style>\n<section class=\"lwd-hero\" id=\"hero\">\n  <div class=\"kicker\"><span class=\"pulse\"></span>Estudio creativo · Brand Experience desde Valencia</div>\n  <h1>\n    Creemos en el <em>branding</em>,<br>\n    la <span class=\"pink-underline\">emoción</span> y lo físico.<br>\n    Creamos experiencias<br>\n    de marca.\n  </h1>\n</section>\n"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "24dc1417",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFE600"
+      },
+      "elements": [
+        {
+          "id": "2aea91c4",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "717dab60",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "\n<style>\n.lwd-mani{padding:100px 64px 140px;border-bottom:2px solid #0A0A0A;display:grid;grid-template-columns:1fr 2fr;gap:80px;background:#FFE600;}\n.lwd-mani .label{font-family:\"Archivo Black\",sans-serif;font-size:14px;letter-spacing:.18em;}\n.lwd-mani .label .num{display:inline-block;background:#0A0A0A;color:#FFE600;padding:4px 10px;border-radius:6px;margin-right:12px;font-family:\"JetBrains Mono\",monospace;}\n.lwd-mani h2{font-family:\"Archivo\",sans-serif;font-weight:900;font-size:clamp(40px,4vw,64px);line-height:1;letter-spacing:-0.025em;margin:28px 0 36px;color:#0A0A0A;}\n.lwd-mani .tagline{font-size:22px;line-height:1.3;max-width:460px;font-weight:500;border-top:2px solid #0A0A0A;padding-top:24px;font-family:\"Archivo\",sans-serif;}\n.lwd-mani .lines{font-size:clamp(28px,2.6vw,46px);line-height:1.25;font-weight:800;letter-spacing:-0.01em;font-family:\"Archivo\",sans-serif;}\n.lwd-mani .lines p{margin-bottom:6px;display:flex;flex-wrap:wrap;align-items:baseline;gap:.3em;}\n.lwd-mani .lines .strike{position:relative;display:inline-block;}\n.lwd-mani .lines .strike::after{content:\"\";position:absolute;left:-4%;right:-4%;top:48%;height:5px;background:#E8358C;transform:rotate(-3deg);}\n.lwd-mani .arrow-row{margin-top:36px;font-family:\"JetBrains Mono\",monospace;font-size:14px;letter-spacing:.05em;font-weight:500;display:inline-flex;align-items:center;gap:12px;background:#0A0A0A;color:#FFE600;padding:12px 20px;border-radius:999px;}\n@media(max-width:720px){.lwd-mani{grid-template-columns:1fr;gap:30px;padding:60px 32px;}}\n</style>\n<section class=\"lwd-mani\" id=\"manifiesto\">\n  <div>\n    <div class=\"label\"><span class=\"num\">01</span>MANIFIESTO</div>\n    <h2>Ya está todo dicho<br>… o no.</h2>\n    <p class=\"tagline\">Entendemos el marketing experiencial y el employer branding como un mismo idioma: el de las marcas que se atreven a sentir.</p>\n  </div>\n  <div class=\"lines\">\n    <p><span>De</span> <span class=\"strike\">consumidor</span> <span>a protagonista.</span></p>\n    <p><span>De la</span> <span class=\"strike\">idea</span> <span>a la conexión real.</span></p>\n    <p><span>De</span> <span class=\"strike\">impactar</span> <span>a implicar.</span></p>\n    <p><span>De lo</span> <span class=\"strike\">racional</span> <span>a lo emocional.</span></p>\n    <p><span>De lo</span> <span class=\"strike\">digital</span> <span>a lo real.</span></p>\n    <p><span>Del</span> <span class=\"strike\">like</span> <span>al Wow.</span></p>\n    <p><span>De los</span> <span class=\"strike\">Ads</span> <span>genéricos al Ad Hoc.</span></p>\n    <p><span>De</span> <span class=\"strike\">clientes</span> <span>a partners.</span></p>\n    <span class=\"arrow-row\">→ Léelo entero (15 min)</span>\n  </div>\n</section>\n"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "905db8fb",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFE600"
+      },
+      "elements": [
+        {
+          "id": "b8f63abc",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "046ce761",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "\n<style>\n.lwd-svc{padding:120px 64px 140px;border-bottom:2px solid #0A0A0A;background:#FFE600;}\n.lwd-svc-head{display:grid;grid-template-columns:2fr 1fr;align-items:end;gap:40px;margin-bottom:64px;}\n.lwd-svc-head h2{font-family:\"Archivo\",sans-serif;font-weight:900;font-size:clamp(56px,6.6vw,120px);line-height:0.95;letter-spacing:-0.025em;color:#0A0A0A;}\n.lwd-svc-head .sub{font-size:18px;max-width:360px;line-height:1.35;border-left:3px solid #0A0A0A;padding-left:18px;font-family:\"Archivo\",sans-serif;}\n.lwd-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}\n.lwd-card{aspect-ratio:3/4.2;padding:36px 32px 32px;border:2px solid #0A0A0A;position:relative;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;transition:transform .25s ease;}\n.lwd-card:hover{transform:translateY(-6px);}\n.lwd-card.green{background:#4BE551;}\n.lwd-card.cyan{background:#2EE6F0;}\n.lwd-card.magenta{background:#FF2BD6;}\n.lwd-card .num{font-family:\"JetBrains Mono\",monospace;font-size:13px;letter-spacing:.08em;}\n.lwd-card .title{font-family:\"Archivo Black\",sans-serif;font-size:clamp(48px,5vw,92px);line-height:.92;letter-spacing:-0.02em;margin-top:18px;}\n.lwd-card .sub{font-size:clamp(20px,1.6vw,28px);font-weight:800;line-height:1.15;margin-top:18px;font-family:\"Archivo\",sans-serif;}\n.lwd-card .meta{font-family:\"JetBrains Mono\",monospace;font-size:12px;letter-spacing:.05em;display:flex;justify-content:space-between;border-top:1.5px solid rgba(0,0,0,.4);padding-top:14px;margin-bottom:18px;}\n.lwd-card .btn{align-self:flex-start;display:inline-flex;align-items:center;gap:12px;background:#0A0A0A;color:#fff;padding:14px 20px 14px 24px;border-radius:999px;font-weight:700;font-size:14px;font-family:\"Archivo\",sans-serif;text-decoration:none;}\n.lwd-card .btn-arrow{width:22px;height:22px;border-radius:50%;background:#fff;color:#0A0A0A;display:grid;place-items:center;}\n.lwd-card .glyph{position:absolute;right:-10px;top:-10px;width:100px;height:100px;border:2px solid #0A0A0A;background:#0A0A0A;color:#fff;border-radius:50%;display:grid;place-items:center;font-family:\"Archivo Black\",sans-serif;font-size:18px;transform:rotate(12deg);}\n@media(max-width:720px){.lwd-svc{padding:60px 32px;}.lwd-svc-head{grid-template-columns:1fr;gap:20px;}.lwd-cards{grid-template-columns:1fr;gap:16px;}}\n</style>\n<section class=\"lwd-svc\" id=\"servicios\">\n  <div class=\"lwd-svc-head\">\n    <h2>Lo que amamos<br>hacer en Love We Do.</h2>\n    <p class=\"sub\">Y honestamente, lo que mejor se nos da. Tres unidades, una sola obsesión: <strong>que tu marca se sienta</strong>.</p>\n  </div>\n  <div class=\"lwd-cards\">\n    <article class=\"lwd-card green\">\n      <div>\n        <div class=\"num\">SERVICIO / 01</div>\n        <div class=\"title\">BRAND<br>FEST</div>\n        <p class=\"sub\">Tu marca es<br>cabeza de cartel.</p>\n      </div>\n      <div>\n        <div class=\"meta\"><span>FESTIVALES</span><span>EVENTOS</span></div>\n        <a href=\"#contacto\" class=\"btn\">Quiero mi festival <span class=\"btn-arrow\"><svg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M5 12h14M13 5l7 7-7 7\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span></a>\n      </div>\n      <span class=\"glyph\">FEST</span>\n    </article>\n    <article class=\"lwd-card cyan\">\n      <div>\n        <div class=\"num\">SERVICIO / 02</div>\n        <div class=\"title\">THE<br>UNBO<br>XING<br>LAB</div>\n        <p class=\"sub\">Marketing<br>que se toca.</p>\n      </div>\n      <div>\n        <div class=\"meta\"><span>UNBOXING</span><span>PACKAGING</span></div>\n        <a href=\"#contacto\" class=\"btn\">Quiero mi Unboxing <span class=\"btn-arrow\"><svg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M5 12h14M13 5l7 7-7 7\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span></a>\n      </div>\n      <span class=\"glyph\">LAB</span>\n    </article>\n    <article class=\"lwd-card magenta\">\n      <div>\n        <div class=\"num\">SERVICIO / 03</div>\n        <div class=\"title\">ADVE<br>RTAIN<br>MENT</div>\n        <p class=\"sub\">Experiencias<br>que generan<br>impacto.</p>\n      </div>\n      <div>\n        <div class=\"meta\"><span>ACTIVACIÓN</span><span>STREET</span></div>\n        <a href=\"#contacto\" class=\"btn\">Quiero mi Activación <span class=\"btn-arrow\"><svg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M5 12h14M13 5l7 7-7 7\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span></a>\n      </div>\n      <span class=\"glyph\">ADV</span>\n    </article>\n  </div>\n</section>\n"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5568cb68",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFE600"
+      },
+      "elements": [
+        {
+          "id": "6d03d1cc",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "86712dae",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "\n<style>\n.lwd-brands{padding:120px 64px 140px;border-bottom:2px solid #0A0A0A;background:#FFE600;}\n.lwd-brands-head{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;margin-bottom:80px;flex-wrap:wrap;}\n.lwd-brands-head h2{font-family:\"Archivo\",sans-serif;font-weight:900;font-size:clamp(56px,6.4vw,120px);line-height:0.95;letter-spacing:-0.025em;color:#0A0A0A;}\n.lwd-brands-head .heart{color:#E8358C;display:inline-block;animation:lwd-beat 1.4s ease-in-out infinite;}\n.lwd-brands-head .sub{font-size:18px;max-width:360px;line-height:1.35;text-align:right;border-right:3px solid #0A0A0A;padding-right:18px;font-family:\"Archivo\",sans-serif;}\n.lwd-logo-grid{display:grid;grid-template-columns:repeat(4,1fr);border:2px solid #0A0A0A;}\n.lwd-logo-cell{aspect-ratio:16/9;border-right:2px solid #0A0A0A;border-bottom:2px solid #0A0A0A;display:grid;place-items:center;font-family:\"Archivo Black\",sans-serif;font-size:22px;letter-spacing:.02em;color:#0A0A0A;background:#FFE600;transition:background .2s ease,color .2s ease;position:relative;}\n.lwd-logo-cell:nth-child(4n){border-right:none;}\n.lwd-logo-grid>.lwd-logo-cell:nth-last-child(-n+4){border-bottom:none;}\n.lwd-logo-cell:hover{background:#0A0A0A;color:#FFE600;}\n.lwd-logo-cell .tag{position:absolute;top:10px;left:12px;font-family:\"JetBrains Mono\",monospace;font-size:10px;font-weight:500;letter-spacing:.06em;opacity:.5;}\n@media(max-width:720px){.lwd-brands{padding:60px 32px;}.lwd-logo-grid{grid-template-columns:repeat(2,1fr);}.lwd-brands-head{flex-direction:column;}.lwd-brands-head .sub{text-align:left;border-right:none;border-left:3px solid #0A0A0A;padding-left:18px;padding-right:0;}}\n</style>\n<section class=\"lwd-brands\" id=\"portafolio\">\n  <div class=\"lwd-brands-head\">\n    <h2>Falling in <span class=\"heart\">♥</span><br>love with...</h2>\n    <p class=\"sub\">Marcas de las que seguimos enamorados desde que trabajamos juntos. <strong>Y vamos a por más.</strong></p>\n  </div>\n  <div class=\"lwd-logo-grid\">\n    <div class=\"lwd-logo-cell\"><span class=\"tag\">01</span>UNIVERSAL</div>\n    <div class=\"lwd-logo-cell\"><span class=\"tag\">02</span>COMUNITAT VLC</div>\n    <div class=\"lwd-logo-cell\"><span class=\"tag\">03</span>TOYS\"R\"US</div>\n    <div class=\"lwd-logo-cell\"><span class=\"tag\">04</span>TELECINCO</div>\n    <div class=\"lwd-logo-cell\"><span class=\"tag\">05</span>TANTANFAN</div>\n    <div class=\"lwd-logo-cell\"><span class=\"tag\">06</span>NEBULOSSA</div>\n    <div class=\"lwd-logo-cell\"><span class=\"tag\">07</span>CINEMA T5</div>\n    <div class=\"lwd-logo-cell\"><span class=\"tag\">08</span>CUATRO</div>\n    <div class=\"lwd-logo-cell\"><span class=\"tag\">09</span>CABAÑERO</div>\n    <div class=\"lwd-logo-cell\"><span class=\"tag\">10</span>WAYNABOX</div>\n    <div class=\"lwd-logo-cell\"><span class=\"tag\">11</span>TUAWA</div>\n    <div class=\"lwd-logo-cell\"><span class=\"tag\">12</span>MA KHIN CAFÉ</div>\n  </div>\n</section>\n"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aa5fecc1",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFE600"
+      },
+      "elements": [
+        {
+          "id": "f908e902",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "b304095d",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "\n<style>\n.lwd-contact{padding:120px 64px 140px;border-bottom:2px solid #0A0A0A;background:#FFE600;}\n.lwd-contact-head{display:grid;grid-template-columns:2fr 1fr;gap:60px;align-items:end;margin-bottom:70px;}\n.lwd-contact-head h2{font-family:\"Archivo\",sans-serif;font-weight:900;font-size:clamp(56px,6.6vw,120px);line-height:0.95;letter-spacing:-0.025em;color:#0A0A0A;}\n.lwd-contact-head .sub{font-size:18px;line-height:1.35;border-left:3px solid #0A0A0A;padding-left:18px;font-family:\"Archivo\",sans-serif;}\n.lwd-form-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:24px 28px;}\n.lwd-field{grid-column:span 6;display:flex;flex-direction:column;gap:8px;}\n.lwd-field label{font-family:\"JetBrains Mono\",monospace;font-size:12px;letter-spacing:.06em;font-weight:500;}\n.lwd-field input{background:transparent;border:none;border-bottom:2px solid #0A0A0A;padding:16px 4px;font-family:\"Archivo\",sans-serif;font-weight:600;font-size:18px;color:#0A0A0A;outline:none;transition:border-color .2s ease;width:100%;}\n.lwd-field input::placeholder{color:rgba(0,0,0,.35);font-weight:400;}\n.lwd-field input:focus{border-bottom-color:#E8358C;}\n.lwd-options-row{grid-column:span 12;display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:40px;}\n.lwd-options-group h3{font-family:\"Archivo Black\",sans-serif;font-size:14px;letter-spacing:.16em;margin-bottom:18px;display:flex;align-items:center;gap:10px;}\n.lwd-options-group h3 .num{background:#0A0A0A;color:#FFE600;padding:3px 8px;border-radius:5px;font-size:11px;font-family:\"JetBrains Mono\",monospace;}\n.lwd-chip{display:inline-block;border:2px solid #0A0A0A;padding:10px 16px;border-radius:999px;margin:0 6px 8px 0;font-size:14px;font-weight:600;cursor:pointer;background:transparent;transition:background .15s ease,color .15s ease;font-family:\"Archivo\",sans-serif;}\n.lwd-chip:hover{background:rgba(0,0,0,.06);}\n.lwd-chip.is-on{background:#0A0A0A;color:#FFE600;}\n.lwd-submit-row{grid-column:span 12;display:flex;align-items:center;justify-content:space-between;border-top:2px solid #0A0A0A;padding-top:28px;margin-top:30px;flex-wrap:wrap;gap:20px;}\n.lwd-submit-row .note{font-family:\"JetBrains Mono\",monospace;font-size:13px;max-width:380px;line-height:1.4;}\n.lwd-submit-btn{display:inline-flex;align-items:center;gap:14px;background:#0A0A0A;color:#FFE600;padding:22px 32px 22px 38px;border-radius:999px;font-family:\"Archivo Black\",sans-serif;font-size:18px;letter-spacing:.02em;border:none;cursor:pointer;transition:background .15s ease,color .15s ease;}\n.lwd-submit-btn:hover{background:#E8358C;color:#fff;}\n.lwd-submit-btn .arrow{width:36px;height:36px;border-radius:50%;background:#FFE600;color:#0A0A0A;display:grid;place-items:center;}\n@media(max-width:720px){.lwd-contact{padding:60px 32px;}.lwd-contact-head{grid-template-columns:1fr;gap:20px;}.lwd-field{grid-column:span 12;}.lwd-options-row{grid-template-columns:1fr;gap:28px;}}\n</style>\n<section class=\"lwd-contact\" id=\"contacto\">\n  <div class=\"lwd-contact-head\">\n    <h2>Hablemos de<br>tu proyecto.</h2>\n    <p class=\"sub\">Toda gran experiencia empieza con un buen briefing. <strong>Cuéntanos más</strong> y te respondemos en menos de 48 horas.</p>\n  </div>\n  <form class=\"lwd-form-grid\" onsubmit=\"event.preventDefault();alert('¡Gracias! Te contactamos en menos de 48 horas.');\">\n    <div class=\"lwd-field\">\n      <label>01 / Nombre y apellidos</label>\n      <input type=\"text\" placeholder=\"¿Cómo te llamas?\" />\n    </div>\n    <div class=\"lwd-field\">\n      <label>02 / Empresa &amp; Cargo</label>\n      <input type=\"text\" placeholder=\"Dónde haces magia\" />\n    </div>\n    <div class=\"lwd-field\">\n      <label>03 / Email</label>\n      <input type=\"email\" placeholder=\"tu@email.com\" />\n    </div>\n    <div class=\"lwd-field\">\n      <label>04 / Teléfono</label>\n      <input type=\"tel\" placeholder=\"+34\" />\n    </div>\n    <div class=\"lwd-options-row\">\n      <div class=\"lwd-options-group\">\n        <h3><span class=\"num\">05</span>TE INTERESA</h3>\n        <button type=\"button\" class=\"lwd-chip\">Evento corporativo</button>\n        <button type=\"button\" class=\"lwd-chip is-on\">Festival de música</button>\n        <button type=\"button\" class=\"lwd-chip\">Activación experiencial</button>\n        <button type=\"button\" class=\"lwd-chip\">Street marketing</button>\n        <button type=\"button\" class=\"lwd-chip\">Lanzamiento · Unboxing</button>\n        <button type=\"button\" class=\"lwd-chip\">Experiencia inmersiva VR</button>\n        <button type=\"button\" class=\"lwd-chip\">Storytelling creativo</button>\n      </div>\n      <div class=\"lwd-options-group\">\n        <h3><span class=\"num\">06</span>TU PRESUPUESTO</h3>\n        <button type=\"button\" class=\"lwd-chip\">&lt; 10.000 €</button>\n        <button type=\"button\" class=\"lwd-chip\">10–15K €</button>\n        <button type=\"button\" class=\"lwd-chip is-on\">15–30K €</button>\n        <button type=\"button\" class=\"lwd-chip\">30–45K €</button>\n        <button type=\"button\" class=\"lwd-chip\">&gt; 45.000 €</button>\n      </div>\n      <div class=\"lwd-options-group\">\n        <h3><span class=\"num\">07</span>TUS OBJETIVOS</h3>\n        <button type=\"button\" class=\"lwd-chip is-on\">Visibilidad</button>\n        <button type=\"button\" class=\"lwd-chip\">Captación de talento</button>\n        <button type=\"button\" class=\"lwd-chip\">Publicity · PR</button>\n        <button type=\"button\" class=\"lwd-chip\">Employer Branding</button>\n        <button type=\"button\" class=\"lwd-chip\">Engagement interno</button>\n        <button type=\"button\" class=\"lwd-chip\">Cultura corporativa</button>\n      </div>\n    </div>\n    <div class=\"lwd-submit-row\">\n      <p class=\"note\">→ Al enviar aceptas nuestra política de privacidad.<br>No spameamos. Solo cosas bonitas, lo prometemos.</p>\n      <button type=\"submit\" class=\"lwd-submit-btn\">\n        Enviar consulta\n        <span class=\"arrow\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M5 12h14M13 5l7 7-7 7\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span>\n      </button>\n    </div>\n  </form>\n  <script>\n  document.querySelectorAll('.lwd-chip').forEach(c=>{c.addEventListener('click',()=>c.classList.toggle('is-on'));});\n  </script>\n</section>\n"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d7e4c6e6",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "layout": "full_width",
+        "gap": "no",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#0A0A0A"
+      },
+      "elements": [
+        {
+          "id": "6f83d0de",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "495c3c70",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "\n<style>\n.lwd-footer{background:#0A0A0A;color:#fff;padding:100px 64px 40px;}\n.lwd-footer-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:60px;margin-bottom:80px;}\n.lwd-footer h3{font-family:\"Archivo Black\",sans-serif;font-size:clamp(40px,4vw,64px);line-height:.95;margin-bottom:28px;}\n.lwd-footer h3 .pink{color:#E8358C;}\n.lwd-contact-list{display:flex;flex-direction:column;gap:10px;font-size:16px;font-weight:500;font-family:\"Archivo\",sans-serif;}\n.lwd-contact-list .item{display:flex;align-items:center;gap:12px;padding:6px 0;border-bottom:1px solid rgba(255,255,255,.12);}\n.lwd-contact-list .item:last-child{border-bottom:none;}\n.lwd-col-title{font-family:\"JetBrains Mono\",monospace;font-size:12px;letter-spacing:.1em;color:rgba(255,255,255,.5);margin-bottom:16px;}\n.lwd-footer .col ul{list-style:none;display:flex;flex-direction:column;gap:10px;font-weight:600;font-size:16px;padding:0;font-family:\"Archivo\",sans-serif;}\n.lwd-footer .col ul a{display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none;transition:color .15s ease;}\n.lwd-footer .col ul a:hover{color:#E8358C;}\n.lwd-footer .col ul a .dot{width:5px;height:5px;background:#E8358C;border-radius:50%;display:inline-block;}\n.lwd-footer-bottom{border-top:1px solid rgba(255,255,255,.15);padding-top:24px;display:flex;justify-content:space-between;align-items:center;font-family:\"JetBrains Mono\",monospace;font-size:12px;color:rgba(255,255,255,.5);flex-wrap:wrap;gap:16px;}\n.lwd-socials{display:flex;gap:10px;}\n.lwd-socials a{width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.25);display:grid;place-items:center;color:#fff;text-decoration:none;transition:background .15s ease,color .15s ease;}\n.lwd-socials a:hover{background:#E8358C;border-color:#E8358C;color:#fff;}\n.lwd-big-mark{margin-top:60px;font-family:\"Archivo Black\",sans-serif;font-size:clamp(120px,22vw,380px);line-height:.85;letter-spacing:-0.04em;color:#E8358C;text-align:center;border-top:1px solid rgba(255,255,255,.15);padding-top:40px;overflow:hidden;white-space:nowrap;}\n@media(max-width:720px){.lwd-footer{padding:60px 32px 32px;}.lwd-footer-top{grid-template-columns:1fr;gap:28px;}}\n</style>\n<footer class=\"lwd-footer\">\n  <div class=\"lwd-footer-top\">\n    <div>\n      <h3>Contacta<br>con <span class=\"pink\">nosotros.</span></h3>\n      <div class=\"lwd-contact-list\">\n        <span class=\"item\">✉&nbsp; hola@lovewedo.es</span>\n        <span class=\"item\">☎&nbsp; (+34) 639 058 283</span>\n        <span class=\"item\">⌖&nbsp; C/ Carlos Cervera, 19 · 46006 Valencia</span>\n      </div>\n    </div>\n    <div class=\"col\">\n      <div class=\"lwd-col-title\">SERVICIOS</div>\n      <ul>\n        <li><a href=\"#\"><span class=\"dot\"></span>Brand Fest</a></li>\n        <li><a href=\"#\"><span class=\"dot\"></span>The Unboxing Lab</a></li>\n        <li><a href=\"#\"><span class=\"dot\"></span>Advertainment</a></li>\n        <li><a href=\"#\"><span class=\"dot\"></span>Brands</a></li>\n      </ul>\n    </div>\n    <div class=\"col\">\n      <div class=\"lwd-col-title\">ESTUDIO</div>\n      <ul>\n        <li><a href=\"#\"><span class=\"dot\"></span>Manifiesto</a></li>\n        <li><a href=\"#\"><span class=\"dot\"></span>Equipo</a></li>\n        <li><a href=\"#\"><span class=\"dot\"></span>Diario</a></li>\n        <li><a href=\"#\"><span class=\"dot\"></span>Prensa</a></li>\n      </ul>\n    </div>\n    <div class=\"col\">\n      <div class=\"lwd-col-title\">LEGAL</div>\n      <ul>\n        <li><a href=\"#\"><span class=\"dot\"></span>Aviso legal</a></li>\n        <li><a href=\"#\"><span class=\"dot\"></span>Privacidad</a></li>\n        <li><a href=\"#\"><span class=\"dot\"></span>Cookies</a></li>\n      </ul>\n    </div>\n  </div>\n  <div class=\"lwd-footer-bottom\">\n    <span>© 2026 LOVE WE DO · Hecho con ♥ desde Valencia</span>\n    <div class=\"lwd-socials\">\n      <a href=\"#\" aria-label=\"Instagram\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"17.5\" cy=\"6.5\" r=\"0.8\" fill=\"currentColor\"/></svg></a>\n      <a href=\"#\" aria-label=\"LinkedIn\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M4.98 3.5a2.5 2.5 0 1 1 0 5.001 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm6 0h3.8v1.7h.05c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.4c0-1.29-.02-2.95-1.8-2.95-1.8 0-2.08 1.4-2.08 2.86V21H9V9Z\"/></svg></a>\n      <a href=\"#\" aria-label=\"Behance\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M7.8 11c1 0 1.5-.5 1.5-1.4 0-.9-.5-1.4-1.5-1.4H4.5V11h3.3Zm.2 5.4c1.1 0 1.7-.5 1.7-1.6 0-1.1-.6-1.6-1.7-1.6H4.5v3.2H8Zm-6-10.4h6c2.6 0 4 1.2 4 3.2 0 1.1-.5 2-1.4 2.5 1.3.5 2 1.5 2 3 0 2.3-1.5 3.7-4.2 3.7H2V6Zm14.5 6.5h4.4c-.2-1.1-1-1.8-2.1-1.8-1.2 0-2 .7-2.3 1.8Zm6.6 1.6h-6.6c.2 1.3 1.1 2 2.5 2 1 0 1.7-.4 2-1h2c-.5 1.8-2 2.9-4 2.9-2.6 0-4.5-1.7-4.5-4.4 0-2.6 1.8-4.5 4.4-4.5 2.7 0 4.4 1.9 4.4 4.6 0 .1 0 .3-.2.4Zm-7.4-8h5.5v1.4h-5.5V6Z\"/></svg></a>\n    </div>\n  </div>\n  <div class=\"lwd-big-mark\">LOVE WE DO</div>\n</footer>\n"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": {
+    "background_background": "classic",
+    "background_color": "#FFE600",
+    "custom_css": "body{background:#FFE600!important;}"
+  }
+}
